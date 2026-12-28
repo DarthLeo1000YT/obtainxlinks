@@ -28,6 +28,18 @@
         min-width: 161px;
         text-align: center;      /* Optional: centers the image horizontally inside the cell */
       }
+        /* Apply flexbox to the first cell */
+        td:first-child {
+          display: flex;
+          align-items: flex-start; /* Aligns image and text to the top */
+          gap: 12px;               /* Space between image and content */
+        }
+      
+        td:first-child img {
+          flex-shrink: 0;          /* Prevents the image from squishing */
+          width: 100px;
+          height: 100px;
+        }
     </style>
   </head>
   <body>
@@ -36,6 +48,7 @@
       <tr>
         <td>
           <h1>Morphe MicroG RE</h1>
+          <img src="gms-icon.png">
           <p>Add Morphe MicroG RE to obtainium/obtainx</p>
           <p>You may have to remove the apk name filter if the regular one doesnt work for you.</p>
         </td>
@@ -50,6 +63,13 @@
           <p>This is here in case you need to update Morphe manager manually. If you want to update it manually, make sure to enable the track only option.</p>
         </td>
         <td><a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/MorpheApp/morphe-manager"><img src="badge_obtainium.png" alt="Get it on Obtainium" height="48px" width="161px"></a></td>
+      </tr>
+      <tr>
+        <td>
+          <h1>Shizuku (thedjchi fork)</h1>
+          <p>this one isnt a obtainium link because shizuku is a dependency for a lot of things and its not a good idea to update shizuku with shizuku.</p>
+        </td>
+        <td><a href="https://github.com/thedjchi/Shizuku"><img src="badge_github.png" alt="Get it on Github" height="48px" width="161px"></a></td>
       </tr>
     </table>
   </body>
